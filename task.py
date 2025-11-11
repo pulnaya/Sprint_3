@@ -101,12 +101,3 @@ class OnlineSalesRegisterCollector:
             date_and_time.append(f'{el[0]}: {el[1](now)}')
 
         return date_and_time
-
-        
-
-
-h = OnlineSalesRegisterCollector()
- # 50 # 55
-
-
-print(h.get_date_and_time())
